@@ -1,5 +1,5 @@
 {
-  "edition": "2026-11-13",
+  "edition": "2026-11-16",
   "companies": [
     {
       "ticker": "ACN",
@@ -491,7 +491,7 @@
       "ticker": "FUSIONCX",
       "name": "Fusion CX",
       "investorURL": "https://www.fusioncx.com/Investor%20Relations/",
-      "scope": "Consolidated business process management and customer experience services. Latest quarter plus three annual totals from restated IPO financials. Quarterly trend and comparisons await further comparable reports; excluded from combined totals until a complete quarterly history is available.",
+      "scope": "Consolidated business process management and customer experience services. Two consecutive quarterly reports are shown separately from three annual totals. Quarterly dollar figures use company-reported USD; annual figures retain period-average conversions. Excluded from combined totals until a complete quarterly history is available.",
       "reports": [
         {
           "periodEnd": "2024-03-31",
@@ -555,33 +555,60 @@
           "periodMonths": 3,
           "reportedValue": 4904840000,
           "reportedCurrency": "INR",
-          "valueUSD": 51812016.94,
-          "sourceURL": "https://www.fusioncx.com/wp-content/uploads/company-financial/rfs/Fusion-CX-RFS-Jun2026.pdf",
-          "note": "Restated consolidated statement of profit and loss, PDF page 9: revenue from operations for April 1 to June 30, 2026, INR millions (4,904.84). Approved September 27, 2026. Only one comparable quarter is available in the reviewed IPO statements; annual figures are shown separately.",
-          "usdMethod": "Period-average ECB reference rate; indicative USD conversion calculated by this app",
-          "fx": {
-            "base": "INR",
-            "quote": "USD",
-            "start": "2026-04-01",
-            "end": "2026-06-30",
-            "observations": 62,
-            "averageRate": 0.010563446909497313,
-            "sourceURL": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
-          },
+          "valueUSD": 52100000,
+          "sourceURL": "https://www.fusioncx.com/investor-relations/stock-exchange-filings/board-matters/Outcome-of-Board-Meeting-Intimation-to-SE-FusionCX-Signed.pdf",
+          "note": "Consolidated revenue from operations for the quarter ended June 30, 2026: INR 4,904.84 million, confirmed in the November results, PDF page 13. The Q2 FY27 presentation, PDF page 20, reports this comparative as USD 52.1 million. This issuer-reported dollar value replaces the previous indicative ECB conversion; annual totals remain separate.",
+          "usdMethod": "Company-reported USD, rounded to USD 0.1 million; Q2 FY27 presentation PDF page 20",
           "performance": {
-            "summary": "Fusion reported INR 4.90 billion of operating revenue for the quarter ended June 2026, about $51.8 million using the app’s currency conversion.",
+            "summary": "June-quarter operating revenue was INR 4.90 billion. The November investor presentation reports the June comparative as USD 52.1 million, replacing the earlier indicative dollar conversion in this app.",
             "drivers": [
-              "The reviewed restated IPO financial statements provide this quarter and separate annual histories, but no matching prior-year quarter for a reliable quarterly growth comparison.",
-              "The statements do not provide a quantified explanation of this quarter’s revenue change by client, industry or AI adoption. No cause has been inferred from the chart."
+              "The reviewed June IPO statements did not quantify the revenue change by client, industry or AI adoption. No specific cause has been inferred for that quarter."
             ],
             "sources": [
               {
-                "title": "Company report",
+                "title": "Restated IPO financial statements",
                 "url": "https://www.fusioncx.com/wp-content/uploads/company-financial/rfs/Fusion-CX-RFS-Jun2026.pdf",
-                "section": "Restated consolidated financial statements: PDF page 9 and revenue/accounting notes"
+                "section": "PDF page 9: June-quarter operating revenue"
+              },
+              {
+                "title": "Q2 FY27 investor presentation",
+                "url": "https://www.fusioncx.com/investor-relations/stock-exchange-filings/regulation-30-Disclosures/Earnings-Call-PPT-for-Q2-H1-FY-Fusion-CX.pdf",
+                "section": "PDF page 20: June 2026 comparative revenue in USD and INR"
               }
             ],
-            "reviewedOn": "2026-11-09"
+            "reviewedOn": "2026-11-16"
+          }
+        },
+        {
+          "periodEnd": "2026-09-30",
+          "periodMonths": 3,
+          "reportedValue": 5252860000,
+          "reportedCurrency": "INR",
+          "valueUSD": 55300000,
+          "sourceURL": "https://www.fusioncx.com/investor-relations/stock-exchange-filings/board-matters/Outcome-of-Board-Meeting-Intimation-to-SE-FusionCX-Signed.pdf",
+          "note": "Consolidated revenue from operations for the three months ended September 30, 2026: INR 5,252.86 million; excludes other income. Board filing approved November 13, PDF page 13. Q2 FY27 presentation PDF page 20 reports USD 55.3 million, 11.9% year-over-year and 6.2% quarter-over-quarter growth in USD. App comparisons use rounded disclosed dollar values, so the displayed sequential change may differ slightly.",
+          "usdMethod": "Company-reported USD, rounded to USD 0.1 million; Q2 FY27 presentation PDF page 20",
+          "performance": {
+            "summary": "September-quarter revenue was USD 55.3 million. Fusion reported 11.9% growth from the prior-year quarter and 6.2% from June in USD; growth in rupees was 22.1% and 7.1%, respectively. The app calculates comparisons from rounded disclosed USD figures, which can produce a small rounding difference.",
+            "drivers": [
+              "Management identified the strongest demand in health-plan services, AI data work and telecom, with banking/financial services, retail, and high-tech/travel also progressing.",
+              "Fusion highlighted accelerating demand for nearshore and onshore contact centers. It did not quantify the separate revenue contribution from each demand driver.",
+              "For the first half, Fusion attributed 12.7 percentage points of rupee revenue growth to organic activity and 7.7 points to acquisitions. These are six-month contributions, not a quarter-only breakdown.",
+              "Management expects recently acquired businesses to contribute to acquisition-driven growth in the second half; this forward-looking statement is separate from the September-quarter results."
+            ],
+            "sources": [
+              {
+                "title": "Q2 FY27 consolidated financial results",
+                "url": "https://www.fusioncx.com/investor-relations/stock-exchange-filings/board-matters/Outcome-of-Board-Meeting-Intimation-to-SE-FusionCX-Signed.pdf",
+                "section": "PDF page 13: exact quarterly revenue and comparatives; INR million"
+              },
+              {
+                "title": "Q2 and H1 FY27 investor presentation",
+                "url": "https://www.fusioncx.com/investor-relations/stock-exchange-filings/regulation-30-Disclosures/Earnings-Call-PPT-for-Q2-H1-FY-Fusion-CX.pdf",
+                "section": "PDF page 15: demand and organic/acquisition growth; page 20: quarterly USD and INR financial metrics"
+              }
+            ],
+            "reviewedOn": "2026-11-16"
           }
         }
       ]
@@ -861,7 +888,7 @@
       "ticker": "NSBBPO",
       "name": "NSB BPO Solutions",
       "investorURL": "https://www.nsbbpo.com/investor-relations",
-      "scope": "Consolidated revenue from operations, including BPO services and trading activities. Reports are six-month totals, not quarterly revenue. Excluded from quarterly combined totals. Latest reviewed half-year ends March 2026; a newer half-year has not yet been published as of this edition.",
+      "scope": "Consolidated revenue from operations, including BPO services and trading activities. Reports are six-month totals, not quarterly revenue. Excluded from quarterly combined totals. Latest reviewed half-year ends September 2026.",
       "reports": [
         {
           "periodEnd": "2024-09-30",
@@ -952,6 +979,41 @@
               }
             ],
             "reviewedOn": "2026-11-09"
+          }
+        },
+        {
+          "periodEnd": "2026-09-30",
+          "periodMonths": 6,
+          "reportedValue": 751047000,
+          "reportedCurrency": "INR",
+          "valueUSD": 7894238.01,
+          "sourceURL": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/12f10c89-bcc5-43d1-9653-dfbdcf4cb278.pdf",
+          "note": "Consolidated revenue from operations for the six months ended September 30, 2026: INR 7,510.47 lakh (INR 75.1047 crore); excludes other income. Board filing dated November 14, PDF page 19. Includes BPO services and trading activities. This is a half-year total, not quarterly revenue, and is excluded from quarterly combined totals.",
+          "usdMethod": "Period-average ECB reference rate; indicative USD conversion calculated by this app",
+          "fx": {
+            "base": "INR",
+            "quote": "USD",
+            "start": "2026-04-01",
+            "end": "2026-09-30",
+            "observations": 128,
+            "averageRate": 0.010510977352908133,
+            "sourceURL": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
+          },
+          "performance": {
+            "summary": "Revenue for the six months ended September 2026 was INR 751.05 million (INR 75.10 crore), up 4.8% from the same half-year of 2025 and down 15.1% from the preceding half-year in rupees. The figures include BPO and goods trading. Dollar chart comparisons also reflect exchange-rate movements.",
+            "drivers": [
+              "The company reports BPO services and goods trading together. The filing does not provide a BPO-only revenue growth breakdown.",
+              "The reviewed filing does not explain the revenue movement through specific client wins or losses, sector demand, acquisitions or AI. No such cause has been inferred.",
+              "All comparisons here are between six-month periods. This revenue is not treated as a quarter or included in the quarterly market totals."
+            ],
+            "sources": [
+              {
+                "title": "November 14 consolidated results filing",
+                "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/12f10c89-bcc5-43d1-9653-dfbdcf4cb278.pdf",
+                "section": "PDF page 19: six-month revenue and comparatives; page 25, note 15: BPO and trading segments"
+              }
+            ],
+            "reviewedOn": "2026-11-16"
           }
         }
       ]
@@ -1528,8 +1590,8 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 2026111301,
-  "publishedAt": "2026-11-13T13:14:46Z",
+  "revision": 2026111601,
+  "publishedAt": "2026-11-16T19:43:02Z",
   "marketSummaries": [
     {
       "id": "midsize",
