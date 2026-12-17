@@ -1,5 +1,5 @@
 {
-  "edition": "2026-11-16",
+  "edition": "2026-12-17",
   "companies": [
     {
       "ticker": "ACN",
@@ -7,15 +7,6 @@
       "investorURL": "https://investor.accenture.com/",
       "scope": "Consolidated Accenture revenue, including consulting and managed services",
       "reports": [
-        {
-          "periodEnd": "2025-08-31",
-          "reportedValue": 17596260000,
-          "reportedCurrency": "USD",
-          "sourceURL": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/accentures-fourth-quarter-fiscal-2026-earnings-release.pdf",
-          "note": "Prior-year comparative; Q4 FY2026 release page 10",
-          "valueUSD": 17596260000,
-          "usdMethod": "Company-reported USD"
-        },
         {
           "periodEnd": "2025-11-30",
           "reportedValue": 18742125000,
@@ -65,6 +56,30 @@
               }
             ],
             "reviewedOn": "2026-11-09"
+          }
+        },
+        {
+          "periodEnd": "2026-11-30",
+          "reportedValue": 19436395000,
+          "reportedCurrency": "USD",
+          "sourceURL": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2027/q1-fy27-accenture-earnings-news-release.pdf",
+          "note": "Q1 FY2027 consolidated income statements, page 8",
+          "valueUSD": 19436395000,
+          "usdMethod": "Company-reported USD",
+          "performance": {
+            "summary": "Accenture reported $19.44 billion in fiscal Q1 revenue, up 4% in US dollars and 5% in local currency year over year.",
+            "drivers": [
+              "Health & Public Service grew 9% and Communications, Media & Technology grew 7% in US dollars. Products revenue was flat.",
+              "Consulting revenue grew 4% and Managed Services grew 3% in US dollars. Exchange rates reduced reported growth by about one percentage point."
+            ],
+            "sources": [
+              {
+                "title": "Company report",
+                "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2027/q1-fy27-accenture-earnings-news-release.pdf",
+                "section": "Q1 FY2027 earnings release, pages 2, 8 and 9"
+              }
+            ],
+            "reviewedOn": "2026-12-17"
           }
         }
       ]
@@ -1590,8 +1605,8 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 2026111601,
-  "publishedAt": "2026-11-16T19:43:02Z",
+  "revision": 2026121701,
+  "publishedAt": "2026-12-17T19:00:25Z",
   "marketSummaries": [
     {
       "id": "midsize",
